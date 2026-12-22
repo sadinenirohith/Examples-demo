@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking Allotment</title>
+</head>
+<body>
+   vehicle Number:
+   <input id="vehicle" type="text"><br>
+   Vehicle Type:
+   <select id="type">
+    <option>Car</option>
+    <option>Bike</option>
+    <option>Bus</option>
+  </select><br><br>
+  Parking Slot:
+  <input id="slot" type="text"><br><br>
+  <button onclick="allocate()">Allot Slot</button>    
+  <h2 id ="result"></h2>
+  
+  <script>
+    function allocate() {
+        var  v=document.getElementById("vehicle").value;
+        var t=document.getElementById("type").value;
+        var s=document.getElementById("slot").value;
+        if(v=="" || t=="" || s==""){
+            document.getElementById("result").innerHTML="Please fill all the details";
+        }
+        else{
+        document.getElementById("result").innerHTML="Parking slot allotted successfully" + "<br>";
+        document.getElementById("result").innerHTML += "vehicle Number: " + v + "<br>" + "Vehicle Type: " + t + "<br>" + "Parking Slot: " + s;
+    }
+}
+  </script>  
+</body>
+</html>
